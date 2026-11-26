@@ -5,8 +5,8 @@
 
 class jeu {
 private :
-  int score;
-  int nb_coups;
+  int score_;
+  int nb_coups_;
 
 public :
   int gagne_ou_perdu;
